@@ -1,0 +1,1 @@
+<nav class="social-row">{% if pagination.has_prev %}<a href="{{ url_for(request.endpoint,page=pagination.prev_num,q=q) }}">← Назад</a>{% endif %}<span>Сторінка {{ pagination.page }} / {{ pagination.pages or 1 }}</span>{% if pagination.has_next %}<a href="{{ url_for(request.endpoint,page=pagination.next_num,q=q) }}">Далі →</a>{% endif %}</nav>

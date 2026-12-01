@@ -1,0 +1,39 @@
+test_duplicate_username (test_auth.AuthTestCase.test_duplicate_username) ... ok
+test_login_success (test_auth.AuthTestCase.test_login_success) ... ok
+test_login_wrong_password (test_auth.AuthTestCase.test_login_wrong_password) ... ok
+test_logout (test_auth.AuthTestCase.test_logout) ... ok
+test_protected_account (test_auth.AuthTestCase.test_protected_account) ... ok
+test_protected_users_list (test_auth.AuthTestCase.test_protected_users_list) ... ok
+test_register_page (test_auth.AuthTestCase.test_register_page) ... ok
+test_register_user (test_auth.AuthTestCase.test_register_user) ... ok
+test_create_post (test_posts.TestPostCRUD.test_create_post)
+Перевірка створення поста ... ok
+test_delete_post (test_posts.TestPostCRUD.test_delete_post)
+Перевірка видалення поста ... ok
+test_read_posts (test_posts.TestPostCRUD.test_read_posts)
+Перевірка отримання постів ... ok
+test_update_post (test_posts.TestPostCRUD.test_update_post)
+Перевірка редагування поста ... ok
+test_create_product (test_product_bp.TestProductCRUD.test_create_product)
+Перевірка створення товару. ... /tmp/lab10pure/wtforms/fields/core.py:427: DeprecationWarning: Passing SelectField choices as tuples is deprecated and will be removed in wtforms 3.4. Please use SelectChoice instead.
+  return self.field_class(*self.args, **kw)
+ok
+test_delete_product (test_product_bp.TestProductCRUD.test_delete_product)
+Перевірка видалення товару. ... ok
+test_read_products (test_product_bp.TestProductCRUD.test_read_products)
+Перевірка перегляду товарів. ... ok
+test_update_product (test_product_bp.TestProductCRUD.test_update_product)
+Перевірка редагування товару. ... ok
+test_create_search_profile_admin (test_social.SocialTests.test_create_search_profile_admin) ... ok
+test_follow_feed (test_social.SocialTests.test_follow_feed) ... ok
+test_like_comment (test_social.SocialTests.test_like_comment) ... ok
+test_permissions (test_social.SocialTests.test_permissions) ... ok
+test_admin_page (test_user_bp.FlaskAppTestCase.test_admin_page)
+Тест маршруту /admin. ... ok
+test_greetings_page (test_user_bp.FlaskAppTestCase.test_greetings_page)
+Тест маршруту /hi/<name>. ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 10.207s
+
+OK

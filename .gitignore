@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.venv/
+.env
+__pycache__/
+*.pyc
+instance/social_uploads/
+contact.log

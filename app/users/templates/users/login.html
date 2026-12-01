@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<main class="register-page"><section class="register-card"><div class="register-header"><h1>Вхід</h1><p>Увійдіть до свого акаунта</p></div>
+<form method="post" class="register-form">{{ form.hidden_tag() }}
+<div class="register-field"><label for="name">Ваше ім'я</label><input id="name" name="name" required autocomplete="username" placeholder="Ім'я користувача"><span class="register-error">{{ message_name or '' }}</span></div>
+<div class="register-field"><label for="password">Ваш пароль</label><input id="password" name="password" type="password" required autocomplete="current-password" placeholder="Пароль"><span class="register-error">{{ message_pass or '' }}</span></div>
+<button class="register-submit" type="submit">Увійти</button></form><div class="register-footer">Немає акаунта? <a href="{{ url_for('users.register') }}">Зареєструватися</a></div></section></main>{% endblock %}

@@ -1,0 +1,17 @@
+<header class="site-header"><nav class="nav container" aria-label="Головна навігація">
+<a class="logo" href="{{ url_for('main.main') }}">BB<span>.</span></a>
+<button class="menu-toggle" aria-label="Відкрити меню" aria-expanded="false" type="button">☰</button>
+<ul class="nav-links">
+<li><a href="{{ url_for('posts.all_posts') }}">Публікації</a></li>
+{% if current_user.is_authenticated %}
+<li><a href="{{ url_for('social.feed') }}">Моя стрічка</a></li>
+<li><a href="{{ url_for('social.people') }}">Пошук людей</a></li>
+<li><a class="nav-create" href="{{ url_for('posts.create_post') }}">+ Створити пост</a></li>
+{% endif %}
+<li><details class="nav-dropdown"><summary>Інше</summary><div class="nav-panel">
+<a href="{{ url_for('main.main') }}">Резюме</a><a href="{{ url_for('main.homepage') }}">Домашня сторінка</a><a href="{{ url_for('main.contact') }}">Контакти</a><a href="{{ url_for('product.one') }}">Усі товари</a><a href="{{ url_for('product.detail_product', product_id=1) }}">Деталі товару</a><a href="{{ url_for('users.greetings', name='Bober', age=19) }}">Сторінка привітання</a>
+</div></details></li>
+{% if current_user.is_authenticated %}
+<li><details class="nav-dropdown"><summary>Мій акаунт</summary><div class="nav-panel"><a href="{{ url_for('users.account') }}">Налаштування акаунта</a><a href="{{ url_for('social.profile',uid=current_user.id) }}">Мій профіль</a><a href="{{ url_for('social.edit_profile') }}">Редагувати профіль</a><a href="{{ url_for('users.all_users') }}">Усі користувачі</a>{% if current_user.role == 'admin' %}<a href="{{ url_for('social.admin') }}">Адмін-панель</a>{% endif %}<a href="{{ url_for('users.logout') }}">Вийти</a></div></details></li>
+{% else %}<li><a href="{{ url_for('users.login') }}">Увійти</a></li><li><a class="nav-create" href="{{ url_for('users.register') }}">Реєстрація</a></li>{% endif %}
+</ul></nav></header>

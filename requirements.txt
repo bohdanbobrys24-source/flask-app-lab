@@ -1,0 +1,12 @@
+Flask>=3.1,<4
+Flask-SQLAlchemy>=3.1,<4
+Flask-Migrate>=4,<5
+Flask-Bcrypt>=1,<2
+Flask-Login>=0.6,<1
+Flask-WTF>=1.2,<2
+email-validator>=2,<3
+TinyDB>=4,<5
+python-dotenv>=1,<2
+Pillow>=10
+bleach>=6,<7
+mistune>=3,<4
